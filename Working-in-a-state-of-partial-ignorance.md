@@ -1,0 +1,3 @@
+Todo(rhabib): Type up advice on how much literature to read and when to start working.
+
+TL;DR - Read 10-15 papers at a one-two pass level initially. Then dive in on your research problem and don't worry too much about the literature unless you need it. Show your work to people in the field frequently and when you get to a point that you have a reasonable contribution, then do a thorough search and make sure you cite all relevant prior work etc.
