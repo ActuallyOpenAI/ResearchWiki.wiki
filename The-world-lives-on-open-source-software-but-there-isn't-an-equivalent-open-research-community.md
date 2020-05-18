@@ -1,4 +1,4 @@
-# The world lives on open source software but there isn't an equivalent open research community
+# Why?
 
 Doing good research can be very hard. If you're new to the field it can be difficult to know even what are good projects/problems to work on. We think the reason that there isn't an open research community isn't a lack of interest or ability. Having guidance on literature, how to run good experiments and someone to bounce ideas off of can make a huge difference to the likelihood of success.
 
